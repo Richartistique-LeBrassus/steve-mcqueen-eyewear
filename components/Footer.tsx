@@ -21,12 +21,12 @@ const Footer: React.FC = () => {
       <div className="font-bold w-full text-center tracking-wider py-28 
         border-t border-zinc-700"
       >
-        <h2 className="text-4xl mb-1">Steve M<span className="lowercase">c</span>Queen</h2>
+        <h2 className="text-4xl mb-1">Studio 67</h2>
         <h3 className="text-xs">Eyewear</h3>
       </div>   
       <FooterLinks />
       <div className="mt-10 text-center text-xs text-gray-400">
-        &copy; {new Date().getFullYear()} Steve McQueen Eyewear <br/>ReImagined by <br/>Richartistique
+        &copy; {new Date().getFullYear()} Studio 67 Eyewear and all the rights thereto <br/>are owned by <br/>Richartistique Le Brassus
       </div>
     </footer>
   );

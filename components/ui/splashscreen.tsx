@@ -22,7 +22,7 @@ export default function SplashScreen() {
       <h1 
         className="text-3xl font-semibold 
         opacity-0 animate-fade-in [animation-delay:0.5s]">
-        Steve M<span className="lowercase">c</span>Queen
+        Studio 67
       </h1>
             <h2 
         className="uppercase text-base font-semibold 

@@ -11,7 +11,7 @@ export default function Navbar() {
   return (
     <>
       <nav className="bg-neutral-50 text-black fixed top-0 left-0 w-full z-50 shadow-sm
-        py-1 md:py-2 uppercase"
+        py-1 sm:py-2 lg:py-3 xl:py-4 uppercase"
       >
         <div className="mx-auto px-4 md:px-8">
           <div className="flex justify-between items-center h-16">
@@ -43,7 +43,7 @@ export default function Navbar() {
                absolute left-1/2 md:text-[22px] lg:text-2xl
                   transform -translate-x-1/2 font-bold text-xl tracking-wider hover:cursor-pointer">
                 <span>
-                  Steve M<span className="lowercase">c</span>Queen
+                  Studio 67
                 </span>
                 <span className="text-xs  tracking-widest">
                   Eyewear

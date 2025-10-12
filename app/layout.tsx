@@ -5,7 +5,7 @@ import Navbar from "@/components/Navbar";
 //import SplashScreen from "@/components/ui/splashscreen";
 
 export const metadata: Metadata = {
-  title: 'Richartistique | Steve McQueen Eyewear',
+  title: 'Richartistique | Studio 67 Eyewear',
   description: 'Balmain Blackout Rendition by MJ Ríchards',
   icons: {
     icon: [
